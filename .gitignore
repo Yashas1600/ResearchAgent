@@ -1,0 +1,17 @@
+# Environment
+.env
+venv/
+env/
+*.pyc
+__pycache__/
+
+# Outputs
+outputs/
+*.pdf
+*.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
